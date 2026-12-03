@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/pbgit16/Java-DSA/tree/master/0016-3sum-closest) |
 | [0041-first-missing-positive](https://github.com/pbgit16/Java-DSA/tree/master/0041-first-missing-positive) |
 | [0053-maximum-subarray](https://github.com/pbgit16/Java-DSA/tree/master/0053-maximum-subarray) |
+| [0075-sort-colors](https://github.com/pbgit16/Java-DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/pbgit16/Java-DSA/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/pbgit16/Java-DSA/tree/master/0136-single-number) |
 | [0209-minimum-size-subarray-sum](https://github.com/pbgit16/Java-DSA/tree/master/0209-minimum-size-subarray-sum) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/pbgit16/Java-DSA/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/pbgit16/Java-DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/pbgit16/Java-DSA/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/pbgit16/Java-DSA/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/pbgit16/Java-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/pbgit16/Java-DSA/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/pbgit16/Java-DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/pbgit16/Java-DSA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/pbgit16/Java-DSA/tree/master/0125-valid-palindrome) |
 | [0287-find-the-duplicate-number](https://github.com/pbgit16/Java-DSA/tree/master/0287-find-the-duplicate-number) |
@@ -173,4 +176,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/pbgit16/Java-DSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/pbgit16/Java-DSA/tree/master/0509-fibonacci-number) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/pbgit16/Java-DSA/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/pbgit16/Java-DSA/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
