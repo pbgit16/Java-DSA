@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/pbgit16/Java-DSA/tree/master/0016-3sum-closest) |
 | [0041-first-missing-positive](https://github.com/pbgit16/Java-DSA/tree/master/0041-first-missing-positive) |
 | [0053-maximum-subarray](https://github.com/pbgit16/Java-DSA/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/pbgit16/Java-DSA/tree/master/0088-merge-sorted-array) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/pbgit16/Java-DSA/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/pbgit16/Java-DSA/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/pbgit16/Java-DSA/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/pbgit16/Java-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -80,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/pbgit16/Java-DSA/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/pbgit16/Java-DSA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/pbgit16/Java-DSA/tree/master/0125-valid-palindrome) |
 | [0287-find-the-duplicate-number](https://github.com/pbgit16/Java-DSA/tree/master/0287-find-the-duplicate-number) |
