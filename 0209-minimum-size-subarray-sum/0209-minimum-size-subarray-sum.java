@@ -11,7 +11,7 @@ class Solution {
             minlength=Math.min(minlength , r - l +1 );
             sum-=nums[l];
             l++;
-
+            
         }
        
     }
