@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/pbgit16/Java-DSA/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/pbgit16/Java-DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/pbgit16/Java-DSA/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/pbgit16/Java-DSA/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/pbgit16/Java-DSA/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/pbgit16/Java-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/pbgit16/Java-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/pbgit16/Java-DSA/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/pbgit16/Java-DSA/tree/master/0070-climbing-stairs) |
+| [0202-happy-number](https://github.com/pbgit16/Java-DSA/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/pbgit16/Java-DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/pbgit16/Java-DSA/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/pbgit16/Java-DSA/tree/master/0509-fibonacci-number) |
@@ -93,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/pbgit16/Java-DSA/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/pbgit16/Java-DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/pbgit16/Java-DSA/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/pbgit16/Java-DSA/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/pbgit16/Java-DSA/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/pbgit16/Java-DSA/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/pbgit16/Java-DSA/tree/master/0680-valid-palindrome-ii) |
@@ -108,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/pbgit16/Java-DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/pbgit16/Java-DSA/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/pbgit16/Java-DSA/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/pbgit16/Java-DSA/tree/master/0287-find-the-duplicate-number) |
 ## Sliding Window
 |  |
