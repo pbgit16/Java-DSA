@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/pbgit16/Java-DSA/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/pbgit16/Java-DSA/tree/master/0680-valid-palindrome-ii) |
 | [0832-flipping-an-image](https://github.com/pbgit16/Java-DSA/tree/master/0832-flipping-an-image) |
+| [0876-middle-of-the-linked-list](https://github.com/pbgit16/Java-DSA/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/pbgit16/Java-DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Pigeonhole Principle
 |  |
@@ -194,4 +195,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/pbgit16/Java-DSA/tree/master/0141-linked-list-cycle) |
+| [0876-middle-of-the-linked-list](https://github.com/pbgit16/Java-DSA/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
