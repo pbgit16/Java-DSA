@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0041-first-missing-positive](https://github.com/pbgit16/Java-DSA/tree/master/0041-first-missing-positive) |
 | [0076-minimum-window-substring](https://github.com/pbgit16/Java-DSA/tree/master/0076-minimum-window-substring) |
+| [0141-linked-list-cycle](https://github.com/pbgit16/Java-DSA/tree/master/0141-linked-list-cycle) |
 | [0268-missing-number](https://github.com/pbgit16/Java-DSA/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/pbgit16/Java-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/pbgit16/Java-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/pbgit16/Java-DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/pbgit16/Java-DSA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/pbgit16/Java-DSA/tree/master/0125-valid-palindrome) |
+| [0141-linked-list-cycle](https://github.com/pbgit16/Java-DSA/tree/master/0141-linked-list-cycle) |
 | [0287-find-the-duplicate-number](https://github.com/pbgit16/Java-DSA/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/pbgit16/Java-DSA/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/pbgit16/Java-DSA/tree/master/0680-valid-palindrome-ii) |
@@ -101,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/pbgit16/Java-DSA/tree/master/0141-linked-list-cycle) |
 | [0287-find-the-duplicate-number](https://github.com/pbgit16/Java-DSA/tree/master/0287-find-the-duplicate-number) |
 ## Sliding Window
 |  |
@@ -187,4 +190,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/pbgit16/Java-DSA/tree/master/0075-sort-colors) |
+## Linked List
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/pbgit16/Java-DSA/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
