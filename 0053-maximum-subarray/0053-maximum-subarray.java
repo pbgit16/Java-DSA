@@ -1,6 +1,6 @@
 class Solution {
     public int maxSubArray(int[] nums) {
-        int Maxsum=nums[0];
+int Maxsum=nums[0];
 int curr_sum=0;
 
 for(int num:nums){
